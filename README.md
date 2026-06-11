@@ -30,8 +30,8 @@ I build large-scale analytics platforms and data infrastructure — focused on m
 
 | Project | Description |
 |---|---|
-| **Medical Imaging Workstation** | Engineering data infrastructure for medical imaging workflows |
-| **Consumer Banking Analytics Platform** | Large-scale analytics platform powering consumer banking insights at JPMorgan Chase |
+| **Medical Imaging Workstation** | Full-stack medical imaging workstation built with React, FastAPI, Orthanc, PostgreSQL, and DICOM technologies. Supports study browsing, image viewing, measurements, metadata inspection, and radiology workflows. |
+| **Consumer Banking Analytics Platform** | Large-scale consumer banking analytics platform experience involving Snowflake, Python, and enterprise reporting systems. |
 | **Data Engineering Automation Frameworks** | Internal frameworks for automating data pipeline orchestration and deployment |
 
 ---
