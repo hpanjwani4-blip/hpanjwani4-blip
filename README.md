@@ -31,7 +31,7 @@ I build large-scale analytics platforms and data infrastructure — focused on m
 | Project | Description |
 |---|---|
 | **Medical Imaging Workstation** | Full-stack medical imaging workstation built with React, FastAPI, Orthanc, PostgreSQL, and DICOM technologies. Supports study browsing, image viewing, measurements, metadata inspection, and radiology workflows. |
-| **Consumer Banking Analytics Platform** | Large-scale consumer banking analytics platform experience involving Snowflake, Python, and enterprise reporting systems. |
+| **Consumer Banking Analytics Platform** | Large-scale consumer banking analytics platform processing billions of records daily, supporting enterprise reporting and analytical workloads using Snowflake, Python, and Alteryx. |
 | **Data Engineering Automation Frameworks** | Internal frameworks for automating data pipeline orchestration and deployment |
 
 ---
