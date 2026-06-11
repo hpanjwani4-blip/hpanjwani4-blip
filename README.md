@@ -1,0 +1,48 @@
+# Hi, I'm Harsh Panjwani 👋
+
+**Data Engineer @ JPMorgan Chase**
+
+I build large-scale analytics platforms and data infrastructure — focused on making complex data pipelines fast, reliable, and scalable.
+
+---
+
+## 🔧 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+
+---
+
+## 🚀 Current Focus
+
+- **PySpark** — distributed data processing at scale
+- **Kafka** — real-time streaming pipelines
+- **Data Platform Engineering** — building robust, cloud-native data infrastructure
+- **Distributed Data Processing** — optimizing large-scale batch and streaming workloads
+
+---
+
+## 📂 Projects
+
+| Project | Description |
+|---|---|
+| **Medical Imaging Workstation** | Engineering data infrastructure for medical imaging workflows |
+| **Consumer Banking Analytics Platform** | Large-scale analytics platform powering consumer banking insights at JPMorgan Chase |
+| **Data Engineering Automation Frameworks** | Internal frameworks for automating data pipeline orchestration and deployment |
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/hpanjwani4-blip)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/hpanjwani4-blip)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hpanjwani4-blip&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+</p>
